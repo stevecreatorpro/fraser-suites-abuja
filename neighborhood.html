@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concierge Guide | Fraser Suites Abuja</title>
+  <meta name="description" content="Discover Abuja with our expert concierge guide. Located in the Central Business District near major embassies and corporate HQs.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link">Facilities</a>
+      <a href="meetings.html" class="nav-link">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="min-height: 50vh; height: 50vh;">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1548678967-f1aca2e77b09?auto=format&fit=crop&q=80&w=2000')"></div>
+  <div class="container hero-content">
+    <span class="section-label" style="color:var(--color-white);">Local Guide</span>
+    <h1>The Heart of the Capital</h1>
+    <p class="hero-desc" style="max-width:600px;">Perfectly positioned in the CBD, allowing you to walk to major corporate headquarters, government ministries, and international embassies.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px;">
+      
+      <div class="reveal" style="background:var(--color-warm-grey); padding:32px; border-radius:var(--radius-md); border-top:4px solid var(--color-gold);">
+        <h3 style="margin-bottom:16px;">Corporate Proximity</h3>
+        <p style="margin-bottom:12px;">Less than 10 minutes away from key economic hubs:</p>
+        <ul style="color:var(--color-text-light); font-size:0.9rem; line-height:2;">
+          <li>📍 NNPC Towers</li>
+          <li>📍 World Bank Abuja Office</li>
+          <li>📍 Central Bank of Nigeria</li>
+          <li>📍 Federal Secretariat</li>
+        </ul>
+      </div>
+
+      <div class="reveal" style="background:var(--color-warm-grey); padding:32px; border-radius:var(--radius-md); border-top:4px solid var(--color-gold); transition-delay:0.1s;">
+        <h3 style="margin-bottom:16px;">Diplomatic Zone</h3>
+        <p style="margin-bottom:12px;">Immediate access to the diplomatic enclave:</p>
+        <ul style="color:var(--color-text-light); font-size:0.9rem; line-height:2;">
+          <li>📍 US Embassy</li>
+          <li>📍 British High Commission</li>
+          <li>📍 European Union Delegation</li>
+          <li>📍 UN House</li>
+        </ul>
+      </div>
+
+      <div class="reveal" style="background:var(--color-warm-grey); padding:32px; border-radius:var(--radius-md); border-top:4px solid var(--color-gold); transition-delay:0.2s;">
+        <h3 style="margin-bottom:16px;">Lifestyle & Culture</h3>
+        <p style="margin-bottom:12px;">Weekend exploration just minutes away:</p>
+        <ul style="color:var(--color-text-light); font-size:0.9rem; line-height:2;">
+          <li>📍 Millenium Park</li>
+          <li>📍 Jabi Lake Mall</li>
+          <li>📍 National Mosque</li>
+          <li>📍 Arts & Crafts Village</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center"><p>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  const style = document.createElement('style');
+  style.innerHTML=`.reveal { opacity:0; transform:translateY(30px); transition:all 0.8s ease; } .reveal.active { opacity:1; transform:translate(0); }`;
+  document.head.appendChild(style);
+</script>
+</body>
+</html>

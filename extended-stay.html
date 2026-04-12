@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extended Stay | Corporate & Diplomatic Residences | Fraser Suites Abuja</title>
+  <meta name="description" content="Dedicated extended stay programs for diplomats, NGO workers, and corporate executives in Abuja. Submit a corporate leasing enquiry today.">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .form-group { margin-bottom: 24px; }
+    .form-group label { display:block; font-size: 0.8rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:8px; color:var(--color-text-light); }
+    .form-group input, .form-group select, .form-group textarea { width:100%; border:1px solid var(--color-border); padding:14px; font-size:1rem; border-radius:var(--radius-sm); outline:none; transition:border-color var(--transition-fast); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:var(--color-gold); }
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link" style="color:var(--color-gold);">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link">Facilities</a>
+      <a href="meetings.html" class="nav-link">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="min-height: 50vh; height: 50vh;">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000')"></div>
+  <div class="container hero-content">
+    <span class="section-label" style="color:var(--color-white);">Corporate Leasing</span>
+    <h1>Extended Stay Programs</h1>
+    <p class="hero-desc" style="max-width:600px;">Tailored residential solutions for diplomats, corporate executives, and relocating families seeking the Gold-Standard life in Abuja.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-section" style="align-items:start;">
+    
+    <div class="reveal">
+      <h2 style="margin-bottom:24px;">The Standard for Professionals</h2>
+      <p style="margin-bottom:24px;">Relocating to Abuja or managing a long-term project? Fraser Suites offers dedicated corporate account managers to handle your extended stay requirements seamlesly.</p>
+      
+      <div style="background:var(--color-warm-grey); padding:32px; border-left:4px solid var(--color-gold); margin-bottom:40px;">
+        <h4 style="margin-bottom:12px;">Corporate & Diplomatic Benefits</h4>
+        <ul class="feature-list" style="margin-top:0;">
+          <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Preferential corporate leasing rates</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Visa facilitation recommendations</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Simplified billing and invoicing</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Close proximity to embassies and major corporate HQs</li>
+        </ul>
+      </div>
+
+      <h3 style="margin-bottom:16px;">Family Integration</h3>
+      <p>For executives travelling with family, our 2-Bedroom, 3-Bedroom, and 4-Bedroom penthouses offer multiple bathrooms, spacious kitchens, and proximity to reputable international schools in the Central Business District.</p>
+    </div>
+
+    <div class="reveal" style="background:var(--color-white); padding:40px; box-shadow:var(--shadow-lg); border:1px solid var(--color-border); border-radius:var(--radius-lg);">
+      <h3 style="text-align:center; margin-bottom:8px;">Request a Quote</h3>
+      <p style="text-align:center; color:var(--color-text-light); margin-bottom:32px;">Our Leasing Team will respond within 24 hours.</p>
+      
+      <form id="extendedStayForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Company / Organization / Embassy</label>
+          <input type="text" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Apartment Type Needed</label>
+            <select>
+              <option>Not Sure Yet</option>
+              <option>Studio Suite</option>
+              <option>One-Bedroom Apartment</option>
+              <option>Two-Bedroom Apartment</option>
+              <option>Three-Bedroom Apartment</option>
+              <option>Four-Bedroom Penthouse</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Intended Duration</label>
+            <select>
+              <option>1 - 3 Months</option>
+              <option>3 - 6 Months</option>
+              <option>6 - 12 Months</option>
+              <option>Over 1 Year</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Additional Requirements / Questions</label>
+          <textarea rows="4" placeholder="e.g. Need pet-friendly info, school proximity, etc."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Enquiry</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-text" style="color:white; margin-bottom:20px;">
+          <span style="font-family:'Cinzel'; font-size:1.5rem; letter-spacing:2px;">FRASER SUITES</span>
+          <span style="font-size:0.7rem; letter-spacing:2px; color:var(--color-gold);">ABUJA</span>
+        </div>
+        <p>Plot 294, Leventis Close, Central Business District, Abuja 900211, Nigeria</p>
+      </div>
+      <div class="footer-links">
+        <h4>Stay</h4>
+        <a href="residences.html">Residences Overview</a>
+        <a href="extended-stay.html">Corporate Extended Stay</a>
+        <a href="booking.html">Book Now</a>
+      </div>
+      <div class="footer-links">
+        <h4>Experience</h4>
+        <a href="dining.html">Dining at Fraser</a>
+        <a href="facilities.html">Facilities & Pool</a>
+        <a href="neighborhood.html">Concierge Guide</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  const style = document.createElement('style');
+  style.innerHTML = `
+    .reveal { opacity:0; transform:translateY(30px); transition:all 0.8s ease; }
+    .reveal.active { opacity:1; transform:translate(0); }
+  `;
+  document.head.appendChild(style);
+
+  // Delegated to main.js BookingManager
+</script>
+</body>
+</html>

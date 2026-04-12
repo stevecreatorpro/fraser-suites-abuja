@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Residence | Fraser Suites Abuja</title>
+  <meta name="description" content="Book your stay at Fraser Suites Abuja. Request short stays or arrange your premium airport transfer pre-arrival.">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .booking-grid { display:grid; grid-template-columns:2fr 1fr; gap:40px; }
+    .auth-box { background:var(--color-warm-grey); padding:32px; border-radius:var(--radius-md); }
+    @media(max-width:900px){ .booking-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body style="background:var(--color-warm-grey);">
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link">Facilities</a>
+      <a href="meetings.html" class="nav-link">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<div class="container" style="padding-top:140px; margin-bottom:80px;">
+  <span class="section-label">Secure Reservations</span>
+  <h1 style="margin-bottom:40px;">Finalize Your Booking</h1>
+
+  <div class="booking-grid">
+    <!-- Main Form -->
+    <div style="background:var(--color-white); padding:40px; box-shadow:var(--shadow-sm); border-radius:var(--radius-lg);">
+      <h3 style="margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid var(--color-border);">Guest Information</h3>
+      <form id="checkoutForm">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
+          <div><label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:8px;">First Name</label><input type="text" required style="width:100%;padding:12px;border:1px solid var(--color-border);border-radius:4px;"></div>
+          <div><label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:8px;">Last Name</label><input type="text" required style="width:100%;padding:12px;border:1px solid var(--color-border);border-radius:4px;"></div>
+        </div>
+        <div style="margin-bottom:20px;">
+          <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:8px;">Email Address</label>
+          <input type="email" required style="width:100%;padding:12px;border:1px solid var(--color-border);border-radius:4px;">
+        </div>
+
+        <h3 style="margin-top:40px; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid var(--color-border);">Airport Transfer</h3>
+        <div style="margin-bottom:24px;">
+          <p style="font-size:0.9rem; color:var(--color-text-light); margin-bottom:12px;">We strongly recommend arranging our premium airport transfer service 24-72 hours prior to arrival at Nnamdi Azikiwe International Airport.</p>
+          <label style="display:flex; align-items:center; gap:12px; cursor:pointer; background:var(--color-warm-grey); padding:16px; border-radius:8px;">
+            <input type="checkbox" id="transferCheck" style="width:20px; height:20px;">
+            <span style="font-weight:600;">Yes, I require Airport Pick-up (+₦35,000)</span>
+          </label>
+        </div>
+        
+        <div id="transferDetails" style="display:none; background:rgba(201,169,110,0.1); padding:24px; border-radius:8px; margin-bottom:40px;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+            <div><label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:8px;">Flight Number</label><input type="text" style="width:100%;padding:12px;border:1px solid var(--color-border);border-radius:4px;"></div>
+            <div><label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:8px;">Arrival Time</label><input type="time" style="width:100%;padding:12px;border:1px solid var(--color-border);border-radius:4px;"></div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:18px; font-size:1rem;">Complete Booking</button>
+      </form>
+    </div>
+
+    <!-- Summary Sidebar -->
+    <div>
+      <div class="auth-box">
+        <h4 style="margin-bottom:20px;">Your Stay Summary</h4>
+        <div style="display:flex; justify-content:space-between; margin-bottom:12px; font-size:0.9rem;">
+          <span>Check-in</span>
+          <span style="font-weight:600;">Oct 15, 2026</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:12px; font-size:0.9rem;">
+          <span>Check-out</span>
+          <span style="font-weight:600;">Oct 18, 2026</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:24px; font-size:0.9rem;">
+          <span>Residence</span>
+          <span style="font-weight:600;">1-Bedroom Apartment</span>
+        </div>
+        <hr style="border:none; border-top:1px solid var(--color-border); margin-bottom:24px;">
+        <div style="display:flex; justify-content:space-between; font-size:1.2rem; font-weight:700;">
+          <span>Total</span>
+          <span>₦450,000</span>
+        </div>
+      </div>
+      
+      <div style="margin-top:24px; padding:24px; border:1px solid var(--color-border); border-radius:var(--radius-md); background:var(--color-white); text-align:center;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="var(--color-gold)" style="margin-bottom:12px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <h4 style="font-size:0.9rem;">Best Rate Guarantee</h4>
+        <p style="font-size:0.8rem; color:var(--color-text-light); margin-top:8px;">Booking direct via Fraser Suites Abuja ensures you avoid OTA commissions and guarantees your VIP status.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container" style="text-align:center; padding:40px 0;">
+    <p>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Toggle Transfer details
+  document.getElementById('transferCheck').addEventListener('change', function(e) {
+    document.getElementById('transferDetails').style.display = e.target.checked ? 'block' : 'none';
+  });
+
+  // Handle Submit delegated to main.js BookingManager
+</script>
+</body>
+</html>

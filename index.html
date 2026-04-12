@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fraser Suites Abuja | Gold-Standard Serviced Residences</title>
+  <meta name="description" content="Experience TripAdvisor's #1 hotel in Abuja. Fraser Suites offers award-winning gold-standard serviced residences for short stays and extended corporate leasing in the CBD.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏢</text></svg>">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link">Facilities</a>
+      <a href="meetings.html" class="nav-link">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=2000')"></div>
+  <div class="container hero-content">
+    <div class="hero-awards">
+      <div class="hero-award-badge">
+        <span>🏆 TripAdvisor #1 Abuja</span>
+      </div>
+      <div class="hero-award-badge">
+        <span>⭐ Gold-Standard</span>
+      </div>
+    </div>
+    <h1>Intuitive luxury.<br>Unparalleled living.</h1>
+    <p class="hero-desc">Discover the ultimate in contemporary comfort at Nigeria's foremost serviced residences. Perfect for brief visits or extended diplomatic stays.</p>
+  </div>
+</section>
+
+<!-- Dual Booking Path Widget -->
+<section class="booking-widget-wrapper">
+  <div class="container">
+    <div class="booking-widget reveal">
+      <div class="booking-tabs">
+        <button class="booking-tab active" data-target="shortStayForm">
+          Short Stay
+          <svg width="20" height="20" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+        </button>
+        <button class="booking-tab" data-target="longStayForm">
+          Extended Stay
+          <svg width="20" height="20" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+        </button>
+      </div>
+      
+      <!-- Short Stay Form -->
+      <form class="booking-form-area active" id="shortStayForm">
+        <div class="b-grid">
+          <div class="b-field">
+            <label>Check In</label>
+            <input type="date" required>
+          </div>
+          <div class="b-field">
+            <label>Check Out</label>
+            <input type="date" required>
+          </div>
+          <div class="b-field">
+            <label>Apartment Type</label>
+            <select>
+              <option>Studio Suite</option>
+              <option>1-Bedroom Apartment</option>
+              <option>2-Bedroom Apartment</option>
+              <option>3-Bedroom Penthouse</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Check Rates</button>
+        </div>
+      </form>
+
+      <!-- Long Stay Form -->
+      <form class="booking-form-area" id="longStayForm">
+        <div class="b-grid" style="grid-template-columns: repeat(2, 1fr) auto;">
+          <div class="b-field">
+            <label>Intended Duration</label>
+            <select required>
+              <option>1 - 3 Months</option>
+              <option>3 - 6 Months</option>
+              <option>6 - 12 Months</option>
+              <option>1 Year+</option>
+            </select>
+          </div>
+          <div class="b-field">
+            <label>Corporate/Embassy Affiliation</label>
+            <input type="text" placeholder="e.g. UN, Shell, Diplomat" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="background:var(--color-charcoal); border-color:var(--color-charcoal);">Request Corporate Rate</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Why Fraser -->
+<section class="section section-grey">
+  <div class="container">
+    <div style="text-align:center; max-width:800px; margin:0 auto;" class="reveal">
+      <span class="section-label" style="justify-content:center;">Award-Winning Excellence</span>
+      <h2 class="section-title">The undisputed choice for luxury in Abuja</h2>
+      <p>Fraser Suites Abuja sets the benchmark for serviced apartments globally. Designed with Italian furnishings, holistic amenities, and an uncompromising dedication to intuitive guest service.</p>
+    </div>
+
+    <div class="awards-grid reveal">
+      <div class="award-card">
+        <div class="award-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="var(--color-gold)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <h3 class="award-title">#1 Hotel in Abuja</h3>
+        <p class="award-year">TripAdvisor Travelers' Choice</p>
+      </div>
+      <div class="award-card">
+        <div class="award-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="var(--color-gold)"><path d="M20.24 12.24a5 5 0 00-7.08-7.08L12 6.29l-1.16-1.13a5 5 0 00-7.08 7.08L12 20.49l8.24-8.25z"/></svg></div>
+        <h3 class="award-title">Top Winner</h3>
+        <p class="award-year">World Luxury Hotel Awards</p>
+      </div>
+      <div class="award-card">
+        <div class="award-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="var(--color-gold)"><path d="M12 15l-4-4h8l-4 4zm0-6l4-4H8l4 4z"/></svg></div>
+        <h3 class="award-title">Leading Serviced Apartments</h3>
+        <p class="award-year">World Travel Awards</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Residences Intro -->
+<section class="section">
+  <div class="container split-section">
+    <div class="reveal-left">
+      <span class="section-label">126 Residences</span>
+      <h2 class="section-title">Space to live, work, and thrive.</h2>
+      <p style="margin-bottom:20px;">Unlike standard hotel rooms, every Fraser Suites residence—from our Studio Suites to the spectacular Four-Bedroom Penthouse—is equipped with comprehensive living facilities.</p>
+      <ul class="feature-list">
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Fully fitted kitchens (Oven, stovetop, microwave)</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> In-unit laundry and ironing facilities</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Nespresso machines & L'Occitane amenities</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Frette Italian linens & down comforters</li>
+      </ul>
+      <a href="residences.html" class="btn btn-primary" style="margin-top:24px;">Compare Apartments</a>
+    </div>
+    <div class="reveal-right">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800" alt="Fraser Suites Abuja Dining Area" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+    </div>
+  </div>
+</section>
+
+<!-- A Day at Fraser -->
+<section class="section section-dark">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:60px;" class="reveal">
+      <span class="section-label" style="justify-content:center;">Lifestyle</span>
+      <h2 class="section-title">A Day at Fraser</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;" class="reveal">
+      <div style="background:var(--color-slate); border-radius:var(--radius-md); overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=600" alt="Morning Coffee" style="height:250px; width:100%; object-fit:cover;">
+        <div style="padding:24px;">
+          <h4 style="color:var(--color-gold); margin-bottom:8px;">08:00 AM</h4>
+          <p>Start your day with a Nespresso in your suite, followed by a workout in our state-of-the-art fitness centre.</p>
+        </div>
+      </div>
+      <div style="background:var(--color-slate); border-radius:var(--radius-md); overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600" alt="Meeting Room" style="height:250px; width:100%; object-fit:cover;">
+        <div style="padding:24px;">
+          <h4 style="color:var(--color-gold); margin-bottom:8px;">02:00 PM</h4>
+          <p>Host high-profile meetings in our business centre, or retreat to The Cafe for an informal Italian espresso.</p>
+        </div>
+      </div>
+      <div style="background:var(--color-slate); border-radius:var(--radius-md); overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=600" alt="The Gazebo Restaurant" style="height:250px; width:100%; object-fit:cover;">
+        <div style="padding:24px;">
+          <h4 style="color:var(--color-gold); margin-bottom:8px;">08:00 PM</h4>
+          <p>Unwind at The Gazebo—one of Abuja's top-rated restaurants—for open-air live grill and wood-fired pizzas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo-text" style="color:white; margin-bottom:20px;">
+          <span style="font-family:'Cinzel'; font-size:1.5rem; letter-spacing:2px;">FRASER SUITES</span>
+          <span style="font-size:0.7rem; letter-spacing:2px; color:var(--color-gold);">ABUJA</span>
+        </div>
+        <p>Plot 294, Leventis Close, Central Business District, Abuja 900211, Nigeria</p>
+        <p style="margin-top:20px;">Phone: +234 813 988 8888</p>
+        <p>Email: reservations.abuja@frasershospitality.com</p>
+      </div>
+      <div class="footer-links">
+        <h4>Stay</h4>
+        <a href="residences.html">Residences Overview</a>
+        <a href="extended-stay.html">Corporate Extended Stay</a>
+        <a href="booking.html">Book Now</a>
+      </div>
+      <div class="footer-links">
+        <h4>Experience</h4>
+        <a href="dining.html">Dining at Fraser</a>
+        <a href="facilities.html">Facilities & Pool</a>
+        <a href="neighborhood.html">Concierge Guide</a>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="https://instagram.com/frasersuites_abuja" target="_blank">Instagram (11K)</a>
+        <a href="about.html">TripAdvisor Reviews</a>
+        <a href="#">Fraser World Loyalty</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</span>
+      <div style="display:flex; gap:20px;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Add simple animation styles dynamically on load
+  const style = document.createElement('style');
+  style.innerHTML = `
+    .reveal { opacity:0; transform:translateY(30px); transition:all 0.8s ease; }
+    .reveal-left { opacity:0; transform:translateX(-40px); transition:all 0.8s ease; }
+    .reveal-right { opacity:0; transform:translateX(40px); transition:all 0.8s ease; }
+    .reveal.active, .reveal-left.active, .reveal-right.active { opacity:1; transform:translate(0); }
+  `;
+  document.head.appendChild(style);
+</script>
+</body>
+</html>

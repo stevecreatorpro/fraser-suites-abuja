@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facilities & Wellness | Fraser Suites Abuja</title>
+  <meta name="description" content="Discover our year-round outdoor pool, 24-hour fitness centre, and business lounge at Fraser Suites Abuja.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link" style="color:var(--color-gold);">Facilities</a>
+      <a href="meetings.html" class="nav-link">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="min-height: 50vh; height: 50vh;">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&q=80&w=2000')"></div>
+  <div class="container hero-content">
+    <span class="section-label" style="color:var(--color-white);">Holistic Wellness</span>
+    <h1>Leisure & Facilities</h1>
+    <p class="hero-desc" style="max-width:600px;">Everything you need to maintain your lifestyle, perfectly integrated into your Fraser Suites experience.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:40px;">
+      
+      <div class="reveal" style="background:var(--color-warm-grey); border-radius:var(--radius-lg); overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800" style="height:300px; width:100%; object-fit:cover;">
+        <div style="padding:40px;">
+          <h3 style="margin-bottom:12px;">Outdoor Swimming Pool</h3>
+          <p>Our year-round temperature-controlled pool is an oasis in the CBD. Features a children's wading pool and poolside service from The Gazebo.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="background:var(--color-warm-grey); border-radius:var(--radius-lg); overflow:hidden; transition-delay:0.1s;">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" style="height:300px; width:100%; object-fit:cover;">
+        <div style="padding:40px;">
+          <h3 style="margin-bottom:12px;">24-Hour Fitness Centre</h3>
+          <p>Maintain your peak performance with our fully-equipped gym featuring modern cardio and strength-training equipment, accessible 24/7.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="background:var(--color-warm-grey); border-radius:var(--radius-lg); overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800" style="height:300px; width:100%; object-fit:cover;">
+        <div style="padding:40px;">
+          <h3 style="margin-bottom:12px;">Business Centre & Lounge</h3>
+          <p>Conduct your affairs efficiently in our 24-hour business lounge, featuring high-speed secure printing, workstations, and high-speed Wi-Fi.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="background:var(--color-warm-grey); border-radius:var(--radius-lg); overflow:hidden; transition-delay:0.1s;">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800" style="height:300px; width:100%; object-fit:cover;">
+        <div style="padding:40px;">
+          <h3 style="margin-bottom:12px;">Arcade & Game Room</h3>
+          <p>Unwind after a long day or entertain the family in our dedicated game room, offering arcade games, billiards, and a relaxed atmosphere.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center">
+    <p>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+  const style = document.createElement('style');
+  style.innerHTML=`
+    .reveal { opacity:0; transform:translateY(30px); transition:all 0.8s ease; }
+    .reveal.active { opacity:1; transform:translate(0); }
+  `;
+  document.head.appendChild(style);
+</script>
+</body>
+</html>

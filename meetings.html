@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meetings & Conferences | Fraser Suites Abuja</title>
+  <meta name="description" content="Host your boardroom meetings, corporate events, and conferences at Fraser Suites Abuja. State-of-the-art AV and catering available.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">FS</div>
+      <div class="logo-text">
+        <span class="logo-name">FRASER SUITES</span>
+        <span class="logo-tag">Abuja, Nigeria</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="residences.html" class="nav-link">Residences</a>
+      <a href="extended-stay.html" class="nav-link">Extended Stay</a>
+      <a href="dining.html" class="nav-link">Dining</a>
+      <a href="facilities.html" class="nav-link">Facilities</a>
+      <a href="meetings.html" class="nav-link" style="color:var(--color-gold);">Meetings</a>
+      <a href="about.html" class="nav-link">Why Fraser</a>
+      <a href="my-bookings.html" class="nav-link" style="position:relative;">My Bookings <span class="booking-badge" style="position:absolute;top:-8px;right:-12px;width:20px;height:20px;border-radius:50%;background:var(--color-gold);color:var(--color-charcoal);font-size:0.65rem;font-weight:700;display:none;align-items:center;justify-content:center;">0</span></a>
+      <a href="booking.html" class="nav-book-btn">Book Now</a>
+    </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="min-height: 50vh; height: 50vh;">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1517502884422-41ae89d15b04?auto=format&fit=crop&q=80&w=2000')"></div>
+  <div class="container hero-content">
+    <span class="section-label" style="color:var(--color-white);">Corporate Venues</span>
+    <h1>Meetings & Events</h1>
+    <p class="hero-desc" style="max-width:600px;">Elevate your corporate gatherings with our premium conference centre, boardroom facilities, and bespoke catering options.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-section">
+    <div class="reveal-left">
+      <h2 class="section-title">Seamless Corporate Hosting</h2>
+      <p style="margin-bottom:20px;">Located perfectly in the Central Business District, our versatile conference rooms provide an uncompromising standard for your most critical business engagements.</p>
+      <ul class="feature-list">
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> State-of-the-art Audio/Visual Equipment</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> High-speed dedicated WiFi</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Natural illumination & ergonomic seating</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Tailored catering from our Resident Chefs</li>
+      </ul>
+    </div>
+    <div class="reveal-right" style="background:var(--color-warm-grey); padding:40px; border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+      <h3 style="margin-bottom:24px;">Event Enquiry</h3>
+      <form id="meetingForm">
+        <input type="text" placeholder="Company Name" required style="width:100%; margin-bottom:16px; border:1px solid var(--color-border); padding:14px; border-radius:4px;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
+          <input type="text" placeholder="Full Name" required style="width:100%; border:1px solid var(--color-border); padding:14px; border-radius:4px;">
+          <input type="email" placeholder="Email Address" required style="width:100%; border:1px solid var(--color-border); padding:14px; border-radius:4px;">
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
+          <input type="date" required style="width:100%; border:1px solid var(--color-border); padding:14px; border-radius:4px;">
+          <select style="width:100%; border:1px solid var(--color-border); padding:14px; border-radius:4px;">
+            <option>Up to 10 People</option>
+            <option>10 - 30 People</option>
+            <option>30 - 50 People</option>
+            <option>50+ People</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Proposal Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center"><p>© 2026 Fraser Suites Abuja. A Frasers Hospitality Property.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  const style = document.createElement('style');
+  style.innerHTML=`.reveal-left { opacity:0; transform:translateX(-40px); transition:all 0.8s ease; } .reveal-right { opacity:0; transform:translateX(40px); transition:all 0.8s ease; } .reveal-left.active, .reveal-right.active { opacity:1; transform:translateX(0); }`;
+  document.head.appendChild(style);
+
+  // Delegated to main.js BookingManager
+</script>
+</body>
+</html>
