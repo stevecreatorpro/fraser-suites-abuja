@@ -322,3 +322,9 @@ p { font-size: 0.95rem; color: var(--color-text-light); }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction:column; gap:16px; text-align:center; }
 }
+
+/* Mobile: stack inline-styled grids so content does not spill off screen */
+@media (max-width: 768px) {
+  [style*="grid-template-columns"]:not([style*="auto-fit"]) { grid-template-columns: minmax(0, 1fr) !important; }
+  [style*="grid-template-columns"] > * { min-width: 0; }
+}
